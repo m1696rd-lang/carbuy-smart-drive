@@ -5,9 +5,9 @@ import carbuyLogo from "@/assets/carbuy-logo.png";
 
 const navLinks = [
   { label: "Inicio", href: "#inicio" },
-  { label: "Financiamiento", href: "#financiamiento" },
-  { label: "Contacto", href: "#contacto" },
+  { label: "Opciones de Financiamiento", href: "#financiamiento" },
   { label: "Aliados", href: "#aliados" },
+  { label: "Contacto", href: "#contacto" },
 ];
 
 const Navbar = () => {
@@ -48,7 +48,7 @@ const Navbar = () => {
             </a>
           ))}
           <a
-            href="https://wa.me/50688888888"
+            href="https://wa.link/ab4b8y"
             target="_blank"
             rel="noopener noreferrer"
             className="bg-primary text-primary-foreground px-5 py-2.5 rounded-md text-sm font-semibold hover:bg-primary/90 transition-colors"
@@ -84,7 +84,7 @@ const Navbar = () => {
                 </a>
               ))}
               <a
-                href="https://wa.me/50688888888"
+                href="https://wa.link/ab4b8y"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="bg-primary text-primary-foreground px-5 py-3 rounded-md text-center font-semibold mt-2"

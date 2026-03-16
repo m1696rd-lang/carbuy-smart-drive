@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Wrench, Droplets, Shield, Snowflake, MessageCircle, MapPin, ChevronDown, ChevronUp } from "lucide-react";
+import { Wrench, Droplets, Shield, Snowflake, MessageCircle, MapPin, ChevronDown, ChevronUp, Instagram, Facebook } from "lucide-react";
 
 const partners = [
   {
@@ -35,7 +35,10 @@ const partners = [
     subtitle: "Limpieza y Cuidado Automotriz",
     contact: "CH Lavacar",
     desc: "Aliado especializado en limpieza y cuidado automotriz. Lavado completo, aspirado, limpieza de vestiduras, pulido de faros y tratamientos de estética automotriz que mantienen tu vehículo limpio, protegido y con presentación impecable.",
-    whatsapp: null,
+    waze: "https://www.waze.com/en/live-map/directions/cr/san-jose/san-jose/ch-lavacar?place=ChIJS7AHFM7joI8RyRTjv3gp7rY",
+    whatsapp: "https://wa.link/8cdopt",
+    facebook: "https://www.facebook.com/profile.php?id=100083239026930",
+    instagram: "https://www.instagram.com/ch.lavacar/",
   },
 ];
 
@@ -122,6 +125,28 @@ const PartnersSection = () => {
                       >
                         <MapPin size={14} />
                         Waze
+                      </a>
+                    )}
+                    {item.facebook && (
+                      <a
+                        href={item.facebook}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                      >
+                        <Facebook size={14} />
+                        Facebook
+                      </a>
+                    )}
+                    {item.instagram && (
+                      <a
+                        href={item.instagram}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                      >
+                        <Instagram size={14} />
+                        Instagram
                       </a>
                     )}
                   </div>

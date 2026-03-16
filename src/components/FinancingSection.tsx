@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Building2, Landmark, Wallet, ArrowRight, Mail, Phone, MessageCircle, ChevronDown, ChevronUp } from "lucide-react";
+import { Building2, Landmark, ArrowRight, Mail, Phone, MessageCircle, ChevronDown, ChevronUp, Globe } from "lucide-react";
 
 const financingPartners = [
   {
@@ -11,16 +11,16 @@ const financingPartners = [
         name: "Coopealianza",
         contact: "Jordan Rueda",
         desc: "Comunicáte directamente con el Asesor Jordan Rueda de Coopealianza por medio del correo, WhatsApp o por el formulario web.",
-        email: "centrodeventas@coopealianza.fi.cr",
-        whatsapp: null,
-        website: "https://www.coopealianza.fi.cr",
+        email: "mailto:centrodeventas@coopealianza.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Jordan%20Rueda%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
+        whatsapp: "https://wa.link/vr98pt",
+        website: "https://coopealianza.fi.cr/solicitud-de-servicio-asesor/?prod=Credito&ori=Formulario_Electronico&tipo=NEW&ase=jrueda",
       },
       {
         name: "Coopenae",
         contact: "Cristian Herrera Campos",
         role: "Ejecutivo de Fuerza de Ventas",
         desc: "Cristian Herrera te puede ayudar con opciones de financiamiento personal. Si sos asalariado con al menos 1 año de laborar y salario bruto desde ₡450,000, podés aplicar.",
-        email: "cherrera@coopenae.fi.cr",
+        email: "mailto:cherrera@coopenae.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Cristian%20Herrera%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
         whatsapp: "https://wa.link/v5b740",
         phone: "+506 2257-9060 ext. 6140",
       },
@@ -34,16 +34,15 @@ const financingPartners = [
         name: "Banco Nacional",
         contact: "Weiner Spence",
         role: "Asesor Bancario",
-        desc: "Créditos de hasta ₡7.5 millones. Requisitos: cédula vigente, constancia salarial desde ₡300,000, estabilidad laboral mínimo 1 año.",
-        email: "wspencer@bncr.fi.cr",
-        whatsapp: null,
-        phone: "6484-8513",
+        desc: "Hablá directamente con el Asesor Weiner Spence del Banco Nacional por medio del correo o WhatsApp y consultá por las opciones de crédito disponibles.",
+        email: "mailto:wspencer@bncr.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Weiner%20Spence%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
+        whatsapp: "https://wa.link/8ge3el",
       },
       {
         name: "Banco Nacional",
         contact: "Minor Espinoza",
         desc: "Consultá directamente con el Asesor Minor Espinoza del Banco Nacional por medio del correo y solicitá información sobre los préstamos disponibles.",
-        email: "mespinozac@bncr.fi.cr",
+        email: "mailto:mespinozac@bncr.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Minor%20Espinoza%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
         whatsapp: null,
       },
       {
@@ -71,7 +70,7 @@ const FinancingSection = () => {
           transition={{ duration: 0.6 }}
           className="text-center mb-16"
         >
-          <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-3">Financiamiento</p>
+          <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-3">Opciones de Financiamiento</p>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl tracking-tight" style={{ color: "hsl(0 0% 98%)" }}>
             Opciones de financiamiento
             <br />
@@ -136,7 +135,7 @@ const FinancingSection = () => {
                         <div className="flex flex-wrap gap-2">
                           {partner.email && (
                             <a
-                              href={`mailto:${partner.email}`}
+                              href={partner.email}
                               className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                             >
                               <Mail size={14} />
@@ -163,6 +162,17 @@ const FinancingSection = () => {
                               Llamar
                             </a>
                           )}
+                          {partner.website && (
+                            <a
+                              href={partner.website}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                            >
+                              <Globe size={14} />
+                              Formulario Web
+                            </a>
+                          )}
                         </div>
                       </div>
                     </motion.div>
@@ -180,12 +190,13 @@ const FinancingSection = () => {
           className="text-center mt-12"
         >
           <a
-            href="https://wa.me/50688888888"
+            href="https://wa.link/ab4b8y"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold hover:bg-primary/90 transition-colors"
           >
-            Consultar financiamiento
+            <MessageCircle size={18} />
+            Consultar opciones de financiamiento
             <ArrowRight size={18} />
           </a>
         </motion.div>

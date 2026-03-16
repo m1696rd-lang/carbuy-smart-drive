@@ -49,8 +49,7 @@ const HeroSection = () => {
             className="text-lg md:text-xl max-w-xl mb-10 leading-relaxed"
             style={{ color: "hsl(0 0% 75%)" }}
           >
-            Vehículos nacionales e importados, asesoría estratégica, tramitología completa
-            y acompañamiento real durante todo el proceso de compra.
+            Vehículos nacionales e importados desde Estados Unidos, Corea y Panamá con asesoría experta, tramitología completa y acompañamiento real durante todo el proceso de compra.
           </motion.p>
 
           <motion.div
@@ -60,7 +59,7 @@ const HeroSection = () => {
             className="flex flex-col sm:flex-row gap-4"
           >
             <a
-              href="https://wa.me/50688888888"
+              href="https://wa.link/ab4b8y"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold text-lg hover:bg-primary/90 transition-all animate-pulse-glow"
@@ -74,7 +73,7 @@ const HeroSection = () => {
               style={{ color: "hsl(0 0% 95%)" }}
             >
               <CreditCard size={20} />
-              Ver financiamiento
+              Ver opciones de financiamiento
             </a>
           </motion.div>
         </div>
