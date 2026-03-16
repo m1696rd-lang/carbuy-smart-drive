@@ -8,7 +8,6 @@ const FinalCTA = () => {
 
   return (
     <section className="relative py-20 md:py-28 overflow-hidden" ref={ref}>
-      {/* Red gradient background */}
       <div className="absolute inset-0 bg-primary" />
       <div className="absolute inset-0" style={{ background: "linear-gradient(135deg, hsl(359 98% 42%) 0%, hsl(359 98% 52%) 50%, hsl(0 80% 35%) 100%)" }} />
 
@@ -27,7 +26,7 @@ const FinalCTA = () => {
             Escribinos y recibí asesoría para comprar mejor.
           </p>
           <a
-            href="https://wa.me/50688888888"
+            href="https://wa.link/ab4b8y"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-foreground text-background px-10 py-4 rounded-md font-semibold text-lg hover:bg-foreground/90 transition-colors"

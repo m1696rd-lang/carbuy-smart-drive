@@ -15,7 +15,7 @@ const StickyWhatsApp = () => {
     <AnimatePresence>
       {visible && (
         <motion.a
-          href="https://wa.me/50688888888"
+          href="https://wa.link/ab4b8y"
           target="_blank"
           rel="noopener noreferrer"
           initial={{ scale: 0, opacity: 0 }}
