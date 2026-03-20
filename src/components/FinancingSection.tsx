@@ -50,7 +50,7 @@ const financingPartners = [
         contact: "Jose Pablo Morales",
         desc: "Contactá por WhatsApp al asesor del Banco Popular Jose Pablo Morales y pedí información sobre los créditos disponibles.",
         email: null,
-        whatsapp: "https://wa.link/3gwyb6",
+        whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Jose%20Pablo%20Morales%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20sobre%20cr%C3%A9dito%20disponible.",
       },
     ],
   },
