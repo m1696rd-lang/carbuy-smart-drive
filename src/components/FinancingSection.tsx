@@ -36,7 +36,7 @@ const financingPartners = [
         role: "Asesor Bancario",
         desc: "Hablá directamente con el Asesor Weiner Spence del Banco Nacional por medio del correo o WhatsApp y consultá por las opciones de crédito disponibles.",
         email: "mailto:wspencer@bncr.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Weiner%20Spence%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
-        whatsapp: "https://wa.link/8ge3el",
+        whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Weiner%20Spence%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20sobre%20cr%C3%A9dito%20personal.",
       },
       {
         name: "Banco Nacional",
