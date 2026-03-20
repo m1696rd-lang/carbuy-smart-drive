@@ -7,7 +7,7 @@ const values = [
   { icon: Car, title: "Vehículos nacionales e importados", desc: "Accedé a opciones en Costa Rica y del extranjero con total respaldo." },
   { icon: Search, title: "Compra estratégica", desc: "Te ayudamos a encontrar el vehículo ideal según tu presupuesto y necesidades." },
   { icon: Users, title: "Acompañamiento real", desc: "No estás solo. Te guiamos paso a paso desde la búsqueda hasta la entrega." },
-  { icon: FileText, title: "Tramitología completa", desc: "Nos encargamos de todo el papeleo: traspaso, placas, marchamo y más." },
+  { icon: FileText, title: "Tramitología completa", desc: "Nos encargamos de todo el papeleo legal: traspaso, inscripción, placas y permisos." },
   { icon: Shield, title: "Asesoría antes de comprar", desc: "Evaluamos opciones contigo antes de tomar decisiones importantes." },
   { icon: TrendingDown, title: "Ahorro y transparencia", desc: "Información clara, precios justos y sin sorpresas ocultas." },
 ];
