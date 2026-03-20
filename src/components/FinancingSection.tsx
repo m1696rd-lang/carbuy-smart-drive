@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Building2, Landmark, ArrowRight, Mail, Phone, MessageCircle, ChevronDown, ChevronUp, Globe } from "lucide-react";
+import { Building2, Landmark, ArrowRight, Mail, Phone, MessageCircle, ChevronDown, ChevronUp, Globe, Wallet } from "lucide-react";
 
 const financingPartners = [
   {
