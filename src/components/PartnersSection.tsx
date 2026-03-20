@@ -27,7 +27,7 @@ const partners = [
     subtitle: "Refrigeración Motriz",
     contact: "Adrián Mora López",
     desc: "Técnico oficial especializado en refrigeración motriz y sistemas de transporte refrigerado comercial. Diagnóstico especializado en fallas del aire acondicionado, reparación y mantenimiento, y soporte técnico para flotas con necesidades de refrigeración comercial.",
-    whatsapp: "https://wa.link/wc40yi",
+    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20a%20Air%20Solutions%20CR%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
   },
   {
     icon: Droplets,
