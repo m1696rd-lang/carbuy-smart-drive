@@ -10,7 +10,7 @@ const partners = [
     contact: "Juan Carlos Carvajal",
     desc: "Nuestro mecánico oficial cuenta con trato transparente y trayectoria destacada en vehículos de alto rendimiento del Gran Turismo, incluyendo su participación en el GT Challenge de Las Américas. Diagnósticos certeros, mantenimiento preventivo y revisiones generales con enfoque técnico de primer nivel.",
     waze: "https://www.waze.com/en/live-map/directions/cr/san-jose/san-juan-de-dios/jcmotors?place=ChIJC8sWrfHjoI8RdrirQSLfyKo",
-    whatsapp: "https://wa.link/z9xy8c",
+    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20a%20JC%20Motors%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
   },
   {
     icon: Shield,
