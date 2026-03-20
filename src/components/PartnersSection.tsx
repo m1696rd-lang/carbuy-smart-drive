@@ -10,7 +10,7 @@ const partners = [
     contact: "Juan Carlos Carvajal",
     desc: "Nuestro mecánico oficial cuenta con trato transparente y trayectoria destacada en vehículos de alto rendimiento del Gran Turismo, incluyendo su participación en el GT Challenge de Las Américas. Diagnósticos certeros, mantenimiento preventivo y revisiones generales con enfoque técnico de primer nivel.",
     waze: "https://www.waze.com/en/live-map/directions/cr/san-jose/san-juan-de-dios/jcmotors?place=ChIJC8sWrfHjoI8RdrirQSLfyKo",
-    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20a%20JC%20Motors%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
+    whatsapp: "https://api.whatsapp.com/send?phone=50672332316&text=%20%C2%A1Hola%20Juan%20Carlos!%20%F0%9F%91%A8%E2%80%8D%F0%9F%94%A7%0A%0AVengo%20de%20parte%20de%20CarBuy%20Costa%20Rica.%0AMe%20gustar%C3%ADa%20recibir%20soporte%2C%20una%20revisi%C3%B3n%20mec%C3%A1nica%2C%20%20un%20arreglo%20o%20cotizar%20un%20repuesto%20de%20un%20veh%C3%ADculo.%0A%C2%BFPod%C3%A9s%20ayudarme%20con%20eso%3F",
   },
   {
     icon: Shield,
@@ -19,7 +19,7 @@ const partners = [
     contact: "Kevin Morales – Wilber Hernández (Cod. 110881)",
     desc: "No esperés a último momento para proteger tu inversión. Kevin Morales, asesor de la oficina de seguros del INS de Wilber Hernández, evaluará tus necesidades reales de uso para recomendarte el tipo de seguro más adecuado: cobertura total, daños a terceros y más.",
     waze: "https://www.waze.com/en/live-map/directions/cr/san-jose/desamparados/agente-de-seguros-wilber-hernandez?place=ChIJ275dUkrjoI8R_bpB7ark-nQ",
-    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20la%20Oficina%20de%20Seguros%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
+    whatsapp: "https://api.whatsapp.com/send?phone=50683665357&text=%C2%A1Hola%20Kevin!%20%F0%9F%91%8B%20Me%20refirieron%20desde%20CarBuy%20Costa%20Rica%0A%0A%F0%9F%9A%97.%20Estoy%20buscando%20asesor%C3%ADa%20para%20asegurar%20mi%20veh%C3%ADculo%20%F0%9F%93%91%F0%9F%94%92.%20%C2%BFMe%20pod%C3%A9s%20ayudar%3F",
   },
   {
     icon: Snowflake,
@@ -27,7 +27,9 @@ const partners = [
     subtitle: "Refrigeración Motriz",
     contact: "Adrián Mora López",
     desc: "Técnico oficial especializado en refrigeración motriz y sistemas de transporte refrigerado comercial. Diagnóstico especializado en fallas del aire acondicionado, reparación y mantenimiento, y soporte técnico para flotas con necesidades de refrigeración comercial.",
-    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20a%20Air%20Solutions%20CR%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
+    whatsapp: "https://api.whatsapp.com/send?phone=50671168562&text=%F0%9F%91%8B%20%C2%A1Hola%20Adri%C3%A1n!%0A%0AVi%20tu%20contacto%20en%20CarBuy%20Costa%20Rica%20y%20me%20interesa%20una%20consulta%20sobre%20el%20servicio%20en%20refrigeraci%C3%B3n%20y%20aire%20acondicionado.%0A%0A%C2%BFPod%C3%A9s%20ayudarme%20con%20una%20revisi%C3%B3n%2C%20cotizaci%C3%B3n%2C%20repuesto%20o%20reparaci%C3%B3n%3F",
+    facebook: "https://www.facebook.com/p/Air-Solutions-28-61556461706678/",
+    instagram: "https://www.instagram.com/airsolutions28/",
   },
   {
     icon: Droplets,
@@ -36,7 +38,7 @@ const partners = [
     contact: "CH Lavacar",
     desc: "Aliado especializado en limpieza y cuidado automotriz. Lavado completo, aspirado, limpieza de vestiduras, pulido de faros y tratamientos de estética automotriz que mantienen tu vehículo limpio, protegido y con presentación impecable.",
     waze: "https://www.waze.com/en/live-map/directions/cr/san-jose/san-jose/ch-lavacar?place=ChIJS7AHFM7joI8RyRTjv3gp7rY",
-    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20a%20CH%20Lavacar%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
+    whatsapp: "https://api.whatsapp.com/send?phone=50687359393&text=Hola%F0%9F%91%8B%0AMe%20recomendaron%20CH%20Lavacar%20%F0%9F%A7%BC%20desde%20%F0%9F%9A%97%20CarBuy%20Costa%20Rica.%0A%0AMe%20gustar%C3%ADa%20consultar%20por%20los%20servicios%20de%20lavado%20y%20cuidado%20del%20veh%C3%ADculo.%20%E2%9C%A8%F0%9F%92%8E",
     facebook: "https://www.facebook.com/profile.php?id=100083239026930",
     instagram: "https://www.instagram.com/ch.lavacar/",
   },
