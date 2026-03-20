@@ -19,7 +19,7 @@ const partners = [
     contact: "Kevin Morales – Wilber Hernández (Cod. 110881)",
     desc: "No esperés a último momento para proteger tu inversión. Kevin Morales, asesor de la oficina de seguros del INS de Wilber Hernández, evaluará tus necesidades reales de uso para recomendarte el tipo de seguro más adecuado: cobertura total, daños a terceros y más.",
     waze: "https://www.waze.com/en/live-map/directions/cr/san-jose/desamparados/agente-de-seguros-wilber-hernandez?place=ChIJ275dUkrjoI8R_bpB7ark-nQ",
-    whatsapp: "https://wa.link/ym4zuk",
+    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20la%20Oficina%20de%20Seguros%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
   },
   {
     icon: Snowflake,
