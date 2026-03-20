@@ -5,7 +5,7 @@ import carbuyLogo from "@/assets/carbuy-logo.png";
 
 const navLinks = [
   { label: "Inicio", href: "#inicio" },
-  { label: "Opciones de Financiamiento", href: "#financiamiento" },
+  { label: "Financiamiento", href: "#financiamiento" },
   { label: "Aliados", href: "#aliados" },
   { label: "Contacto", href: "#contacto" },
 ];

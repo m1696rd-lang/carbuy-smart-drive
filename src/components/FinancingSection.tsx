@@ -1,8 +1,22 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Building2, Landmark, ArrowRight, Mail, Phone, MessageCircle, ChevronDown, ChevronUp, Globe } from "lucide-react";
+import { Building2, Landmark, ArrowRight, Mail, Phone, MessageCircle, ChevronDown, ChevronUp, Globe, Wallet } from "lucide-react";
 
 const financingPartners = [
+  {
+    category: "Financiamiento Propio",
+    icon: Wallet,
+    partners: [
+      {
+        name: "CarBuy Costa Rica",
+        contact: "Financiamiento Directo",
+        role: "Sujeto a aprobación",
+        desc: "Contamos con financiamiento propio para tu vehículo. Consultá con nosotros para conocer los requisitos y condiciones. Sujeto a evaluación y aprobación.",
+        email: null,
+        whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20consultar%20sobre%20el%20financiamiento%20propio%20de%20CarBuy%20Costa%20Rica.%20%C2%BFCu%C3%A1les%20son%20los%20requisitos%3F",
+      },
+    ],
+  },
   {
     category: "Cooperativas",
     icon: Building2,
