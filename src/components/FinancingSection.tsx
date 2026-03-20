@@ -21,7 +21,7 @@ const financingPartners = [
         role: "Ejecutivo de Fuerza de Ventas",
         desc: "Cristian Herrera te puede ayudar con opciones de financiamiento personal. Si sos asalariado con al menos 1 año de laborar y salario bruto desde ₡450,000, podés aplicar.",
         email: "mailto:cherrera@coopenae.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Cristian%20Herrera%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
-        whatsapp: "https://wa.link/v5b740",
+        whatsapp: "https://wa.me/50622579060?text=%C2%A1Hola!%20Cristian%20Herrera%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20sobre%20cr%C3%A9dito%20personal.",
         phone: "+506 2257-9060 ext. 6140",
       },
     ],
