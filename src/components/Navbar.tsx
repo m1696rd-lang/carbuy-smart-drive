@@ -33,7 +33,7 @@ const Navbar = () => {
     >
       <div className="container flex items-center justify-between h-16 md:h-20">
         <a href="#inicio">
-          <img src={carbuyLogo} alt="CarBuy Costa Rica" className="h-10 md:h-12 w-auto" />
+          <img src={carbuyLogo} alt="CarBuy Costa Rica" className="h-[50px] md:h-[60px] w-auto" />
         </a>
 
         {/* Desktop */}
