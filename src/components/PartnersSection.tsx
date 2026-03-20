@@ -36,7 +36,7 @@ const partners = [
     contact: "CH Lavacar",
     desc: "Aliado especializado en limpieza y cuidado automotriz. Lavado completo, aspirado, limpieza de vestiduras, pulido de faros y tratamientos de estética automotriz que mantienen tu vehículo limpio, protegido y con presentación impecable.",
     waze: "https://www.waze.com/en/live-map/directions/cr/san-jose/san-jose/ch-lavacar?place=ChIJS7AHFM7joI8RyRTjv3gp7rY",
-    whatsapp: "https://wa.link/8cdopt",
+    whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20contactar%20a%20CH%20Lavacar%20por%20medio%20de%20CarBuy%20Costa%20Rica.",
     facebook: "https://www.facebook.com/profile.php?id=100083239026930",
     instagram: "https://www.instagram.com/ch.lavacar/",
   },

@@ -8,6 +8,7 @@ import PartnersSection from "@/components/PartnersSection";
 import ContactSection from "@/components/ContactSection";
 import FinalCTA from "@/components/FinalCTA";
 import StickyWhatsApp from "@/components/StickyWhatsApp";
+import ScrollToTop from "@/components/ScrollToTop";
 
 const Index = () => {
   return (
@@ -22,6 +23,7 @@ const Index = () => {
       <ContactSection />
       <FinalCTA />
       <StickyWhatsApp />
+      <ScrollToTop />
     </div>
   );
 };

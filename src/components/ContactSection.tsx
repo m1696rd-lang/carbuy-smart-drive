@@ -72,7 +72,7 @@ const ContactSection = () => {
 
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-primary/10 flex flex-col md:flex-row items-center justify-between gap-4">
-          <img src={carbuyLogo} alt="CarBuy Costa Rica" className="h-8 w-auto opacity-60" />
+          <img src={carbuyLogo} alt="CarBuy Costa Rica" className="h-10 w-auto opacity-60" />
           <p className="text-xs" style={{ color: "hsl(0 0% 50%)" }}>
             © {new Date().getFullYear()} CarBuy Costa Rica. Todos los derechos reservados.
           </p>
