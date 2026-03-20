@@ -197,23 +197,6 @@ const FinancingSection = () => {
           ))}
         </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
-          transition={{ duration: 0.5, delay: 0.4 }}
-          className="text-center mt-12"
-        >
-          <a
-            href="https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20consultar%20opciones%20de%20financiamiento%20con%20CarBuy%20Costa%20Rica."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold hover:bg-primary/90 transition-colors"
-          >
-            <MessageCircle size={18} />
-            Consultar opciones de financiamiento
-            <ArrowRight size={18} />
-          </a>
-        </motion.div>
       </div>
     </section>
   );
