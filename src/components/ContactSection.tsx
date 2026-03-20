@@ -59,7 +59,7 @@ const ContactSection = () => {
             className="text-center"
           >
             <a
-              href="https://wa.link/ab4b8y"
+              href="https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20cotizar%20un%20veh%C3%ADculo%20con%20CarBuy%20Costa%20Rica."
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-3 bg-primary text-primary-foreground px-10 py-4 rounded-md font-semibold text-lg hover:bg-primary/90 transition-colors"
@@ -72,7 +72,7 @@ const ContactSection = () => {
 
         {/* Footer */}
         <div className="mt-20 pt-8 border-t border-primary/10 flex flex-col md:flex-row items-center justify-between gap-4">
-          <img src={carbuyLogo} alt="CarBuy Costa Rica" className="h-8 w-auto opacity-60" />
+          <img src={carbuyLogo} alt="CarBuy Costa Rica" className="h-10 w-auto opacity-60" />
           <p className="text-xs" style={{ color: "hsl(0 0% 50%)" }}>
             © {new Date().getFullYear()} CarBuy Costa Rica. Todos los derechos reservados.
           </p>
