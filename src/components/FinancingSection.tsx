@@ -26,7 +26,7 @@ const financingPartners = [
         contact: "Jordan Rueda",
         desc: "Comunicáte directamente con el Asesor Jordan Rueda de Coopealianza por medio del correo, WhatsApp o por el formulario web.",
         email: "mailto:centrodeventas@coopealianza.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Jordan%20Rueda%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
-        whatsapp: "https://wa.me/50661274916?text=%C2%A1Hola!%20Jordan%20Rueda%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20sobre%20cr%C3%A9dito%20personal.",
+        whatsapp: "https://wa.link/vr98pt",
         website: "https://coopealianza.fi.cr/solicitud-de-servicio-asesor/?prod=Credito&ori=Formulario_Electronico&tipo=NEW&ase=jrueda",
       },
       {
