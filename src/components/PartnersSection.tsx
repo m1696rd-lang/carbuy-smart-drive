@@ -43,7 +43,7 @@ const partners = [
     instagram: "https://www.instagram.com/ch.lavacar/",
   },
   {
-    icon: Wrench,
+    icon: Paintbrush,
     name: "Jorge Montero",
     subtitle: "Taller de Pintura",
     contact: "Jorge Montero",
