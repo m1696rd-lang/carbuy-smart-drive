@@ -1,0 +1,102 @@
+import { motion, useInView } from "framer-motion";
+import { useRef } from "react";
+import { Star } from "lucide-react";
+import christopherImg from "@/assets/testimonial-christopher.png";
+import byronImg from "@/assets/testimonial-byron.png";
+import mariaVersaImg from "@/assets/testimonial-maria-versa.png";
+import mariaKicksImg from "@/assets/testimonial-maria-kicks.png";
+
+const testimonials = [
+  {
+    name: "Christopher M.",
+    vehicle: "Hyundai Tucson 2012",
+    tag: "Compra con enfoque de inversión",
+    image: christopherImg,
+    quote:
+      "Compré el Tucson a muy buen precio con la idea de usarlo y eventualmente revenderlo si salía la oportunidad. Antes de cerrar, el carro fue revisado con el servicio de Juan Carlos Carvajal, que es aliado de CarBuy, entonces tuve respaldo técnico real. Además, como es mi primer carro, me han seguido ayudando después de la compra con dudas y recomendaciones. No es solo vender y ya, sí hay acompañamiento.",
+  },
+  {
+    name: "Byron B.",
+    vehicle: "Hyundai Elantra 2012",
+    tag: "Compra validada + recomendación",
+    image: byronImg,
+    quote:
+      "Antes de comprar, llevamos el carro al mecánico que yo elegí y se le hicieron pruebas sin problema. Eso me dio tranquilidad para cerrar. Hasta ahora el carro ha salido bueno y por eso mismo los recomendé con un amigo. Cuando más adelante cambie de carro o busque otro, definitivamente los voy a tomar en cuenta.",
+  },
+  {
+    name: "María Cortés",
+    vehicle: "Nissan Versa 2012 → Nissan Kicks 2023",
+    tag: "Venta + importación",
+    images: [mariaVersaImg, mariaKicksImg],
+    quote:
+      "Con CarBuy vendí mi Nissan Versa 2012 y también importé un Nissan Kicks 2023 desde Estados Unidos. 🇺🇸➡🇨🇷 Todo el proceso fue claro, ordenado y con acompañamiento en cada paso. Desde la venta hasta la importación, sentí respaldo y seguimiento constante.",
+  },
+];
+
+const TestimonialsSection = () => {
+  const ref = useRef(null);
+  const inView = useInView(ref, { once: true, margin: "-100px" });
+
+  return (
+    <section className="py-20 md:py-28 bg-background" ref={ref}>
+      <div className="container">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6 }}
+          className="text-center mb-16"
+        >
+          <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-3">Testimonios</p>
+          <h2 className="font-display text-4xl md:text-5xl lg:text-6xl tracking-tight text-foreground">
+            Clientes que
+            <br />
+            <span className="text-gradient-red">compraron mejor</span>
+          </h2>
+        </motion.div>
+
+        <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          {testimonials.map((t, i) => (
+            <motion.div
+              key={t.name}
+              initial={{ opacity: 0, y: 30 }}
+              animate={inView ? { opacity: 1, y: 0 } : {}}
+              transition={{ duration: 0.5, delay: i * 0.15 }}
+              className="rounded-xl border border-border bg-card overflow-hidden hover:shadow-card-hover hover:border-primary/30 transition-all"
+            >
+              {/* Image */}
+              <div className="aspect-square overflow-hidden">
+                <img
+                  src={t.image || (t.images && t.images[0])}
+                  alt={`${t.name} - ${t.vehicle}`}
+                  className="w-full h-full object-cover"
+                />
+              </div>
+
+              <div className="p-6">
+                {/* Stars */}
+                <div className="flex gap-1 mb-3">
+                  {[...Array(5)].map((_, s) => (
+                    <Star key={s} className="text-primary fill-primary" size={16} />
+                  ))}
+                </div>
+
+                <span className="text-xs font-semibold text-primary uppercase tracking-wider">{t.tag}</span>
+
+                <p className="text-muted-foreground text-sm leading-relaxed mt-3 mb-4 italic">
+                  "{t.quote}"
+                </p>
+
+                <div className="border-t border-border pt-4">
+                  <p className="font-bold text-foreground text-sm">{t.name}</p>
+                  <p className="text-muted-foreground text-xs">{t.vehicle}</p>
+                </div>
+              </div>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+};
+
+export default TestimonialsSection;

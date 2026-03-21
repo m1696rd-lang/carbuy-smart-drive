@@ -1,7 +1,10 @@
 import Navbar from "@/components/Navbar";
 import HeroSection from "@/components/HeroSection";
 import ValueProposition from "@/components/ValueProposition";
+import VehiclesSection from "@/components/VehiclesSection";
 import HowItWorks from "@/components/HowItWorks";
+import TestimonialsSection from "@/components/TestimonialsSection";
+import FAQSection from "@/components/FAQSection";
 import TrustSection from "@/components/TrustSection";
 import FinancingSection from "@/components/FinancingSection";
 import PartnersSection from "@/components/PartnersSection";
@@ -16,7 +19,10 @@ const Index = () => {
       <Navbar />
       <HeroSection />
       <ValueProposition />
+      <VehiclesSection />
       <HowItWorks />
+      <TestimonialsSection />
+      <FAQSection />
       <TrustSection />
       <FinancingSection />
       <PartnersSection />
