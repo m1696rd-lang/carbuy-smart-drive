@@ -166,16 +166,27 @@ const FinancingSection = () => {
                               className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                             >
                               <MessageCircle size={14} />
-                              WhatsApp
+                              WhatsApp{partner.whatsapp2 ? " 1" : ""}
+                            </a>
+                          )}
+                          {partner.whatsapp2 && (
+                            <a
+                              href={partner.whatsapp2}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                            >
+                              <MessageCircle size={14} />
+                              WhatsApp 2
                             </a>
                           )}
                           {partner.phone && (
                             <a
-                              href={`tel:${partner.phone}`}
+                              href={partner.phoneLabel ? partner.phone : `tel:${partner.phone}`}
                               className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                             >
                               <Phone size={14} />
-                              Llamar
+                              {partner.phoneLabel || "Llamar"}
                             </a>
                           )}
                           {partner.website && (
