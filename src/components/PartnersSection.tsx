@@ -42,6 +42,14 @@ const partners = [
     facebook: "https://www.facebook.com/profile.php?id=100083239026930",
     instagram: "https://www.instagram.com/ch.lavacar/",
   },
+  {
+    icon: Wrench,
+    name: "Jorge Montero",
+    subtitle: "Taller de Pintura",
+    contact: "Jorge Montero",
+    desc: "Aliado especializado en pintura automotriz. Contactá a Jorge Montero para cotizaciones de pintura, retoques y acabados profesionales para tu vehículo.",
+    whatsapp: "https://api.whatsapp.com/send?phone=50689255136&text=%C2%A1Hola%20Jorge!%20%F0%9F%91%8B%20Me%20refirieron%20desde%20CarBuy%20Costa%20Rica.%20Me%20gustar%C3%ADa%20consultar%20sobre%20servicios%20de%20pintura%20automotriz.",
+  },
 ];
 
 const PartnersSection = () => {
