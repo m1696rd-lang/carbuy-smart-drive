@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
 import { useRef, useState } from "react";
-import { Wrench, Droplets, Shield, Snowflake, MessageCircle, MapPin, ChevronDown, ChevronUp, Instagram, Facebook } from "lucide-react";
+import { Wrench, Droplets, Shield, Snowflake, MessageCircle, MapPin, ChevronDown, ChevronUp, Instagram, Facebook, Paintbrush } from "lucide-react";
 
 const partners = [
   {
@@ -41,6 +41,14 @@ const partners = [
     whatsapp: "https://api.whatsapp.com/send?phone=50687359393&text=Hola%F0%9F%91%8B%0AMe%20recomendaron%20CH%20Lavacar%20%F0%9F%A7%BC%20desde%20%F0%9F%9A%97%20CarBuy%20Costa%20Rica.%0A%0AMe%20gustar%C3%ADa%20consultar%20por%20los%20servicios%20de%20lavado%20y%20cuidado%20del%20veh%C3%ADculo.%20%E2%9C%A8%F0%9F%92%8E",
     facebook: "https://www.facebook.com/profile.php?id=100083239026930",
     instagram: "https://www.instagram.com/ch.lavacar/",
+  },
+  {
+    icon: Paintbrush,
+    name: "Jorge Montero",
+    subtitle: "Taller de Pintura",
+    contact: "Jorge Montero",
+    desc: "Aliado especializado en pintura automotriz. Contactá a Jorge Montero para cotizaciones de pintura, retoques y acabados profesionales para tu vehículo.",
+    whatsapp: "https://api.whatsapp.com/send?phone=50689255136&text=%C2%A1Hola%20Jorge!%20%F0%9F%91%8B%20Me%20refirieron%20desde%20CarBuy%20Costa%20Rica.%20Me%20gustar%C3%ADa%20consultar%20sobre%20servicios%20de%20pintura%20automotriz.",
   },
 ];
 
