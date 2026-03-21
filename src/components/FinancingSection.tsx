@@ -36,7 +36,9 @@ const financingPartners = [
         desc: "Cristian Herrera te puede ayudar con opciones de financiamiento personal. Si sos asalariado con al menos 1 año de laborar y salario bruto desde ₡450,000, podés aplicar.",
         email: "mailto:cherrera@coopenae.fi.cr?subject=Consulta%20de%20cr%C3%A9dito%20personal%20a%20CarBuy%20Costa%20Rica&body=%C2%A1Hola!%20Cristian%20Herrera%2C%20me%20refirieron%20de%20CarBuy%20Costa%20Rica%20para%20consultar%20informaci%C3%B3n%20sobre%20opciones%20de%20cr%C3%A9dito%20personal.",
         whatsapp: "https://wa.link/v5b740",
-        phone: "+506 2257-9060 ext. 6140",
+        whatsapp2: "https://wa.link/xfqwxa",
+        phone: "tel:+50622579060,6140",
+        phoneLabel: "+506 2257-9060 ext. 6140",
       },
     ],
   },
@@ -164,16 +166,27 @@ const FinancingSection = () => {
                               className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                             >
                               <MessageCircle size={14} />
-                              WhatsApp
+                              WhatsApp{partner.whatsapp2 ? " 1" : ""}
+                            </a>
+                          )}
+                          {partner.whatsapp2 && (
+                            <a
+                              href={partner.whatsapp2}
+                              target="_blank"
+                              rel="noopener noreferrer"
+                              className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
+                            >
+                              <MessageCircle size={14} />
+                              WhatsApp 2
                             </a>
                           )}
                           {partner.phone && (
                             <a
-                              href={`tel:${partner.phone}`}
+                              href={partner.phoneLabel ? partner.phone : `tel:${partner.phone}`}
                               className="inline-flex items-center gap-1.5 text-xs font-medium px-3 py-2 rounded-lg bg-primary/10 text-primary hover:bg-primary/20 transition-colors"
                             >
                               <Phone size={14} />
-                              Llamar
+                              {partner.phoneLabel || "Llamar"}
                             </a>
                           )}
                           {partner.website && (
