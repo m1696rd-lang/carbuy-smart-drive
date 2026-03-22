@@ -49,7 +49,9 @@ const HeroSection = () => {
             className="text-lg md:text-xl max-w-xl mb-10 leading-relaxed"
             style={{ color: "hsl(0 0% 75%)" }}
           >
-            Vehículos nacionales e importados desde Estados Unidos, Corea y Panamá con asesoría experta, tramitología completa y acompañamiento real durante todo el proceso de compra.
+            No comprés carro a ciegas.
+            <br />
+            Te asesoramos, revisamos y te acompañamos para que tomés una decisión segura.
           </motion.p>
 
           <motion.div
@@ -59,13 +61,13 @@ const HeroSection = () => {
             className="flex flex-col sm:flex-row gap-4"
           >
             <a
-              href="https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20cotizar%20un%20veh%C3%ADculo%20con%20CarBuy%20Costa%20Rica."
+              href="https://wa.link/ab4b8y"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center justify-center gap-2 bg-primary text-primary-foreground px-8 py-4 rounded-md font-semibold text-lg hover:bg-primary/90 transition-all animate-pulse-glow"
             >
               <MessageCircle size={20} />
-              Cotizar por WhatsApp
+              Recibir asesoría por WhatsApp
             </a>
             <a
               href="#financiamiento"
@@ -76,6 +78,16 @@ const HeroSection = () => {
               Ver opciones de financiamiento
             </a>
           </motion.div>
+
+          <motion.p
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            transition={{ duration: 0.6, delay: 1.0 }}
+            className="mt-4 text-sm"
+            style={{ color: "hsl(0 0% 55%)" }}
+          >
+            Asesoría, revisión y acompañamiento real.
+          </motion.p>
         </div>
       </div>
     </section>

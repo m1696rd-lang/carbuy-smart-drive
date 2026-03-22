@@ -26,6 +26,7 @@ const ValueProposition = () => {
           className="text-center mb-16"
         >
           <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-3">¿Por qué CarBuy?</p>
+          <p className="text-muted-foreground text-lg mb-4">Comprar carro no debería ser un salto de fe.</p>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl tracking-tight text-foreground">
             Más que vender carros,
             <br />

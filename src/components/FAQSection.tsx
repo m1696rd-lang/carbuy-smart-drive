@@ -56,6 +56,9 @@ const FAQSection = () => {
           className="text-center mb-12"
         >
           <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-3">Preguntas frecuentes</p>
+          <p className="text-muted-foreground text-lg mb-4">
+            Si tenés dudas, es normal. Aquí te respondemos directo.
+          </p>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl tracking-tight" style={{ color: "hsl(0 0% 98%)" }}>
             Dudas comunes,
             <br />

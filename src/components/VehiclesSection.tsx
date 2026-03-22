@@ -6,26 +6,26 @@ const channels = [
   {
     name: "Facebook",
     icon: Facebook,
-    url: "https://www.facebook.com/CarBuyCR/",
-    label: "Ver carros en Facebook",
+    url: "https://www.facebook.com/CarBuyCR",
+    label: "Ver vehículos en Facebook",
   },
   {
     name: "Instagram",
     icon: Instagram,
     url: "https://www.instagram.com/carbuy_cr/",
-    label: "Ver carros en Instagram",
+    label: "Ver vehículos en Instagram",
   },
   {
     name: "TikTok",
     emoji: "🎵",
     url: "https://www.tiktok.com/@carbuy.cr",
-    label: "Ver carros en TikTok",
+    label: "Ver vehículos en TikTok",
   },
   {
     name: "Canal WhatsApp",
     icon: MessageCircle,
-    url: "https://bit.ly/43Ve5Wv",
-    label: "Canal con actualizaciones",
+    url: "https://whatsapp.com/channel/0029Vb69A2kIHphDxDTFVX2O",
+    label: "Ver vehículos en Canal de WhatsApp",
   },
 ];
 
@@ -34,7 +34,7 @@ const VehiclesSection = () => {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-20 md:py-28 bg-surface-dark" ref={ref}>
+    <section id="vehiculos" className="py-20 md:py-28 bg-surface-dark" ref={ref}>
       <div className="container">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -49,15 +49,13 @@ const VehiclesSection = () => {
             <span className="text-gradient-red">disponibles</span>
           </h2>
           <p className="text-lg mt-4 max-w-2xl mx-auto leading-relaxed" style={{ color: "hsl(0 0% 65%)" }}>
-            Publicamos constantemente nuevas opciones en nuestros canales.
-            Podés ver carros disponibles, precios actualizados y oportunidades reales en tiempo real.
-          </p>
-          <p className="text-primary font-semibold text-sm mt-3">
-            No dependemos de un inventario estático. Siempre hay movimiento.
+            Publicamos nuevas oportunidades constantemente en nuestros canales.
+            <br />
+            Podés ver vehículos disponibles con fotos, precios y detalles actualizados.
           </p>
         </motion.div>
 
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto mb-10">
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-3xl mx-auto mb-8">
           {channels.map((ch, i) => (
             <motion.a
               key={ch.name}
@@ -81,24 +79,34 @@ const VehiclesSection = () => {
           ))}
         </div>
 
-        {/* Example post */}
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          animate={inView ? { opacity: 1, y: 0 } : {}}
+        <motion.p
+          initial={{ opacity: 0 }}
+          animate={inView ? { opacity: 1 } : {}}
           transition={{ duration: 0.5, delay: 0.5 }}
-          className="text-center space-y-4"
+          className="text-center text-sm max-w-xl mx-auto mb-6"
+          style={{ color: "hsl(0 0% 55%)" }}
         >
+          Las publicaciones se actualizan constantemente según disponibilidad y oportunidades.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 15 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.5, delay: 0.6 }}
+          className="text-center p-5 rounded-xl bg-surface-elevated border border-primary/10 max-w-2xl mx-auto"
+        >
+          <p className="text-sm leading-relaxed" style={{ color: "hsl(0 0% 70%)" }}>
+            🚗 <strong className="text-foreground">¿Querés vender tu carro?</strong> Podés comunicarte con nosotros para realizar la publicación en consignación.
+          </p>
           <a
-            href="https://www.facebook.com/share/p/1AXMwjL4Gp/"
+            href="https://wa.link/ab4b8y"
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:text-primary/80 transition-colors underline underline-offset-4"
+            className="inline-flex items-center gap-2 text-primary text-sm font-medium mt-3 hover:text-primary/80 transition-colors"
           >
-            👉 Ver ejemplo reciente en Facebook
+            <MessageCircle size={16} />
+            Consultar sobre consignación
           </a>
-          <p className="text-sm max-w-lg mx-auto italic" style={{ color: "hsl(0 0% 55%)" }}>
-            "Si ves algo que te interesa, escribinos y te ayudamos a analizar si realmente vale la pena."
-          </p>
         </motion.div>
       </div>
     </section>
