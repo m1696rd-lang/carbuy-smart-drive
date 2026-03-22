@@ -1,6 +1,6 @@
 import { motion, useInView } from "framer-motion";
-import { useRef } from "react";
-import { Star } from "lucide-react";
+import { useRef, useState, useEffect } from "react";
+import { Star, ChevronLeft, ChevronRight } from "lucide-react";
 import christopherImg from "@/assets/testimonial-christopher.png";
 import byronImg from "@/assets/testimonial-byron.png";
 import mariaVersaImg from "@/assets/testimonial-maria-versa.png";
@@ -24,7 +24,7 @@ const testimonials = [
       "Antes de comprar, llevamos el carro al mecánico que yo elegí y se le hicieron pruebas sin problema. Eso me dio tranquilidad para cerrar. Hasta ahora el carro ha salido bueno y por eso mismo los recomendé con un amigo. Cuando más adelante cambie de carro o busque otro, definitivamente los voy a tomar en cuenta.",
   },
   {
-    name: "María Cortés",
+    name: "María C.",
     vehicle: "Nissan Versa 2012 → Nissan Kicks 2023",
     tag: "Venta + importación",
     images: [mariaVersaImg, mariaKicksImg],
@@ -32,6 +32,51 @@ const testimonials = [
       "Con CarBuy vendí mi Nissan Versa 2012 y también importé un Nissan Kicks 2023 desde Estados Unidos. 🇺🇸➡🇨🇷 Todo el proceso fue claro, ordenado y con acompañamiento en cada paso. Desde la venta hasta la importación, sentí respaldo y seguimiento constante.",
   },
 ];
+
+const MariaCarousel = ({ images }: { images: string[] }) => {
+  const [current, setCurrent] = useState(0);
+
+  useEffect(() => {
+    const timer = setInterval(() => {
+      setCurrent((prev) => (prev + 1) % images.length);
+    }, 4000);
+    return () => clearInterval(timer);
+  }, [images.length]);
+
+  return (
+    <div className="relative aspect-square overflow-hidden group">
+      {images.map((img, i) => (
+        <img
+          key={i}
+          src={img}
+          alt={i === 0 ? "Nissan Versa 2012" : "Nissan Kicks 2023"}
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-700 ${i === current ? "opacity-100" : "opacity-0"}`}
+        />
+      ))}
+      <button
+        onClick={() => setCurrent((prev) => (prev - 1 + images.length) % images.length)}
+        className="absolute left-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-background/70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+      >
+        <ChevronLeft size={16} className="text-foreground" />
+      </button>
+      <button
+        onClick={() => setCurrent((prev) => (prev + 1) % images.length)}
+        className="absolute right-2 top-1/2 -translate-y-1/2 w-8 h-8 rounded-full bg-background/70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity"
+      >
+        <ChevronRight size={16} className="text-foreground" />
+      </button>
+      <div className="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2">
+        {images.map((_, i) => (
+          <button
+            key={i}
+            onClick={() => setCurrent(i)}
+            className={`w-2 h-2 rounded-full transition-colors ${i === current ? "bg-primary" : "bg-foreground/30"}`}
+          />
+        ))}
+      </div>
+    </div>
+  );
+};
 
 const TestimonialsSection = () => {
   const ref = useRef(null);
@@ -52,6 +97,9 @@ const TestimonialsSection = () => {
             <br />
             <span className="text-gradient-red">compraron mejor</span>
           </h2>
+          <p className="text-muted-foreground text-lg mt-4">
+            Personas reales. Procesos reales. Resultados reales.
+          </p>
         </motion.div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-8 max-w-6xl mx-auto">
@@ -63,17 +111,19 @@ const TestimonialsSection = () => {
               transition={{ duration: 0.5, delay: i * 0.15 }}
               className="rounded-xl border border-border bg-card overflow-hidden hover:shadow-card-hover hover:border-primary/30 transition-all"
             >
-              {/* Image */}
-              <div className="aspect-square overflow-hidden">
-                <img
-                  src={t.image || (t.images && t.images[0])}
-                  alt={`${t.name} - ${t.vehicle}`}
-                  className="w-full h-full object-cover"
-                />
-              </div>
+              {t.images ? (
+                <MariaCarousel images={t.images} />
+              ) : (
+                <div className="aspect-square overflow-hidden">
+                  <img
+                    src={t.image}
+                    alt={`${t.name} - ${t.vehicle}`}
+                    className="w-full h-full object-cover"
+                  />
+                </div>
+              )}
 
               <div className="p-6">
-                {/* Stars */}
                 <div className="flex gap-1 mb-3">
                   {[...Array(5)].map((_, s) => (
                     <Star key={s} className="text-primary fill-primary" size={16} />

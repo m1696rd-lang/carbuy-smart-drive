@@ -1,13 +1,14 @@
 import { motion, useInView } from "framer-motion";
 import { useRef } from "react";
-import { Search, ClipboardCheck, Ship, FileText, CheckCircle2 } from "lucide-react";
+import { Search, ClipboardCheck, UserCheck, Ship, FileText, CheckCircle2 } from "lucide-react";
 
 const steps = [
-  { icon: Search, num: "01", title: "Búsqueda del vehículo", desc: "Definimos juntos qué tipo de vehículo necesitás y buscamos las mejores opciones." },
-  { icon: ClipboardCheck, num: "02", title: "Evaluación y revisión", desc: "Revisamos el historial, condiciones y documentación del vehículo." },
-  { icon: Ship, num: "03", title: "Importación y logística", desc: "Si el vehículo viene del extranjero, gestionamos toda la logística de importación." },
-  { icon: FileText, num: "04", title: "Tramitología completa", desc: "Nos encargamos de todo el papeleo legal, traspaso, placas y permisos." },
-  { icon: CheckCircle2, num: "05", title: "Entrega del vehículo", desc: "Recibí tu vehículo listo, con todo en orden y sin complicaciones." },
+  { icon: Search, num: "01", title: "Búsqueda del vehículo", desc: "Definimos juntos qué tipo de vehículo necesitás y buscamos opciones reales según tu presupuesto." },
+  { icon: ClipboardCheck, num: "02", title: "Evaluación y revisión", desc: "Analizamos el estado, historial y condiciones del vehículo antes de tomar cualquier decisión." },
+  { icon: UserCheck, num: "03", title: "Validación y acompañamiento", desc: "Podés revisar el carro con tu mecánico o con nuestros aliados. Si es necesario, te acompañamos físicamente." },
+  { icon: Ship, num: "04", title: "Gestión e importación", desc: "Si el vehículo es importado, coordinamos toda la logística y el proceso." },
+  { icon: FileText, num: "05", title: "Tramitología completa", desc: "Nos encargamos del papeleo legal, inscripción, placas y permisos." },
+  { icon: CheckCircle2, num: "06", title: "Entrega del vehículo", desc: "Recibís tu vehículo listo, sin complicaciones." },
 ];
 
 const HowItWorks = () => {
@@ -15,7 +16,7 @@ const HowItWorks = () => {
   const inView = useInView(ref, { once: true, margin: "-100px" });
 
   return (
-    <section className="py-20 md:py-28 bg-surface-dark" ref={ref}>
+    <section id="proceso" className="py-20 md:py-28 bg-surface-dark" ref={ref}>
       <div className="container">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
@@ -25,10 +26,11 @@ const HowItWorks = () => {
         >
           <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-3">Proceso</p>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl tracking-tight" style={{ color: "hsl(0 0% 98%)" }}>
-            Te acompañamos de la búsqueda
-            <br />
-            <span className="text-gradient-red">a la entrega</span>
+            Cómo funciona
           </h2>
+          <p className="text-lg mt-4" style={{ color: "hsl(0 0% 65%)" }}>
+            Te acompañamos desde la búsqueda hasta la entrega
+          </p>
         </motion.div>
 
         <div className="relative">
@@ -60,6 +62,17 @@ const HowItWorks = () => {
             ))}
           </div>
         </div>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.5, delay: 1.0 }}
+          className="text-center mt-12 text-lg font-semibold text-primary"
+        >
+          En cada paso, estás acompañado.
+          <br />
+          <span style={{ color: "hsl(0 0% 70%)" }} className="font-normal text-base">No tomás decisiones solo.</span>
+        </motion.p>
       </div>
     </section>
   );

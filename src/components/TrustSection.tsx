@@ -49,6 +49,17 @@ const TrustSection = () => {
             </motion.div>
           ))}
         </div>
+
+        <motion.p
+          initial={{ opacity: 0, y: 20 }}
+          animate={inView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.5, delay: 0.7 }}
+          className="text-center mt-12 text-lg font-semibold text-primary"
+        >
+          No vendemos por presión.
+          <br />
+          <span className="text-foreground">Vendemos cuando tiene sentido.</span>
+        </motion.p>
       </div>
     </section>
   );

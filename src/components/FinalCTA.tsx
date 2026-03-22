@@ -18,21 +18,21 @@ const FinalCTA = () => {
           transition={{ duration: 0.6 }}
         >
           <h2 className="font-display text-4xl md:text-5xl lg:text-7xl tracking-tight text-primary-foreground mb-4">
-            Tu próximo carro empieza
+            No arriesgués tu plata.
             <br />
-            con una mejor decisión.
+            Escribinos y comprá con criterio.
           </h2>
           <p className="text-lg md:text-xl text-primary-foreground/80 mb-10 max-w-xl mx-auto">
-            Escribinos y recibí asesoría para comprar mejor.
+            Recibí asesoría personalizada para tu próxima compra.
           </p>
           <a
-            href="https://wa.me/50661274916?text=%C2%A1Hola!%20Me%20interesa%20cotizar%20un%20veh%C3%ADculo%20con%20CarBuy%20Costa%20Rica."
+            href="https://wa.link/ab4b8y"
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-3 bg-foreground text-background px-10 py-4 rounded-md font-semibold text-lg hover:bg-foreground/90 transition-colors"
           >
             <MessageCircle size={22} />
-            Hablar por WhatsApp
+            Recibir asesoría por WhatsApp
           </a>
         </motion.div>
       </div>
