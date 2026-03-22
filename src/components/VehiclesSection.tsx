@@ -96,7 +96,7 @@ const VehiclesSection = () => {
           className="text-center p-5 rounded-xl bg-surface-elevated border border-primary/10 max-w-2xl mx-auto"
         >
           <p className="text-sm leading-relaxed" style={{ color: "hsl(0 0% 70%)" }}>
-            🚗 <strong className="text-foreground">¿Querés vender tu carro?</strong> Podés comunicarte con nosotros para realizar la publicación en consignación.
+            🚗 <strong style={{ color: "hsl(0 0% 98%)" }}>¿Querés vender tu carro?</strong> Podés comunicarte con nosotros para realizar la publicación en consignación.
           </p>
           <a
             href="https://wa.link/ab4b8y"
