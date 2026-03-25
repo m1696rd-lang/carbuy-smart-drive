@@ -26,7 +26,7 @@ const HowItWorks = () => {
         >
           <p className="text-primary font-semibold text-sm tracking-widest uppercase mb-3">Proceso</p>
           <h2 className="font-display text-4xl md:text-5xl lg:text-6xl tracking-tight" style={{ color: "hsl(0 0% 98%)" }}>
-            Cómo funciona
+            ¿Cómo funciona?
           </h2>
           <p className="text-lg mt-4" style={{ color: "hsl(0 0% 65%)" }}>
             Te acompañamos desde la búsqueda hasta la entrega
